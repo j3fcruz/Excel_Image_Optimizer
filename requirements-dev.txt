@@ -1,0 +1,2 @@
+-r requirements.txt
+XlsxWriter>=3.1,<4   # test fixtures only; tested with 3.2.9
